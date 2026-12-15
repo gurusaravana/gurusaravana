@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Dr. Saravanakumar Gurusamy</title>
+  <desc id="d">Associate Professor of Electrical and Electronics Engineering. A closed-loop step response settles onto its setpoint.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06162b"/><stop offset=".55" stop-color="#0a2a4a"/><stop offset="1" stop-color="#05324f"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".13"/><stop offset="1" stop-color="#ffffff" stop-opacity=".04"/>
+    </linearGradient>
+    <linearGradient id="curve" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#48cae4"/><stop offset="1" stop-color="#90e0ef"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#48cae4" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+    <style>
+      .name{font:700 44px 'Space Grotesk','Segoe UI',Helvetica,Arial,sans-serif;fill:#fff;letter-spacing:-.5px}
+      .role{font:500 20px 'Inter','Segoe UI',Helvetica,Arial,sans-serif;fill:#cfe9f5}
+      .tag{font:500 14px 'JetBrains Mono',Consolas,'Courier New',monospace;fill:#90e0ef;letter-spacing:.5px}
+      .ax{font:500 12px 'JetBrains Mono',Consolas,monospace;fill:#90e0ef;fill-opacity:.7}
+      .draw{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 4.5s ease-out .3s infinite}
+      @keyframes draw{0%{stroke-dashoffset:900}60%{stroke-dashoffset:0}100%{stroke-dashoffset:0}}
+      .dot{animation:pulse 2s ease-in-out infinite}
+      @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+      @media (prefers-reduced-motion:reduce){.draw{animation:none;stroke-dashoffset:0}.dot{animation:none}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <circle cx="1020" cy="60" r="120" fill="#0077b6" opacity=".45" filter="url(#blur)"/>
+  <circle cx="160" cy="280" r="110" fill="#00b4d8" opacity=".25" filter="url(#blur)"/>
+
+  <!-- text -->
+  <text x="56" y="92" class="tag">// control · automation · robotics</text>
+  <text x="56" y="148" class="name">Dr. Saravanakumar Gurusamy</text>
+  <text x="56" y="186" class="role">Associate Professor · Electrical and Electronics Engineering</text>
+  <text x="56" y="214" class="role">Presidency University, Bengaluru</text>
+  <circle cx="62" cy="249" r="5" fill="#2ec4b6" class="dot"/>
+  <text x="76" y="254" class="tag">Senior Member IEEE · 18+ years teaching control</text>
+
+  <!-- glass panel with step response -->
+  <rect x="790" y="40" width="360" height="220" rx="16" fill="url(#glass)" stroke="#ffffff" stroke-opacity=".18"/>
+  <text x="812" y="68" class="ax">y(t)  step response</text>
+  <line x1="812" y1="232" x2="1128" y2="232" stroke="#cfe9f5" stroke-opacity=".35"/>
+  <line x1="812" y1="232" x2="812" y2="80" stroke="#cfe9f5" stroke-opacity=".35"/>
+  <line x1="812" y1="120" x2="1128" y2="120" stroke="#2ec4b6" stroke-dasharray="5 6" stroke-opacity=".7"/>
+  <text x="1092" y="112" class="ax">r = 1</text>
+  <path class="draw" fill="none" stroke="url(#curve)" stroke-width="3.2" stroke-linecap="round"
+    d="M812 232 C 840 232, 850 96, 878 90 S 912 138, 936 132 S 968 112, 990 116 S 1030 124, 1060 121 S 1110 120, 1128 120"/>
+  <text x="1100" y="250" class="ax">t</text>
+</svg>
